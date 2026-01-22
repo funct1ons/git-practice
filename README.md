@@ -5,3 +5,5 @@
 "## Project Structure" 
 "- src/: source code" 
 "- docs/: documentation" 
+"## Team Members" 
+"- Alice (Developer)" 
