@@ -6,4 +6,8 @@
 "- src/: source code" 
 "- docs/: documentation" 
 "## Team Members" 
+<<<<<<< HEAD
 "- Bob (Designer)" 
+=======
+"- Alice (Developer)" 
+>>>>>>> feature-conflict
